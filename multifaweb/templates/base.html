@@ -29,10 +29,10 @@
                 </button>
             </div>
             <div class="hidden lg:flex lg:gap-x-12">
-                <a href="#" class="text-sm/6 font-semibold text-white">Home</a>
-                <a href="#" class="text-sm/6 font-semibold text-white">Prodotti</a>
-                <a href="#" class="text-sm/6 font-semibold text-white">Chi siamo</a>
-                <a href="#" class="text-sm/6 font-semibold text-white">Contatti</a>
+                <a href="{{ url_for('home_page') }}" class="text-sm/6 font-semibold text-white">Home</a>
+                <a href="{{ url_for('prodotti_page')}}" class="text-sm/6 font-semibold text-white">Prodotti</a>
+                <a href="{{ url_for('chisiamo_page') }}" class="text-sm/6 font-semibold text-white">Chi siamo</a>
+                <a href="{{ url_for('contatti_page') }}" class="text-sm/6 font-semibold text-white">Contatti</a>
             </div>
             <div class="hidden lg:flex lg:flex-1 lg:justify-end">
                 <a href="#" class="text-sm/6 font-semibold text-white">Login</a>
@@ -103,19 +103,19 @@
         <div class="mx-auto w-full max-w-7xl">
             <div class="grid grid-cols-2 gap-8 px-4 py-6 lg:py-8 md:grid-cols-4">
                 <div>
-                    <h2 class="mb-6 text-sm font-semibold text-heading uppercase text-white">Company</h2>
+                    <h2 class="mb-6 text-sm font-semibold text-heading uppercase text-white">Esplora Sito</h2>
                     <ul class="text-body font-medium">
                         <li class="mb-4">
-                            <a href="#" class=" text-white hover:underline">About</a>
+                            <a href="{{ url_for('home_page') }}" class=" text-white hover:underline">Home</a>
                         </li>
                         <li class="mb-4">
-                            <a href="#" class=" text-white hover:underline">Careers</a>
+                            <a href="{{ url_for('prodotti_page') }}" class=" text-white hover:underline">Prodotti</a>
                         </li>
                         <li class="mb-4">
-                            <a href="#" class=" text-white hover:underline">Brand Center</a>
+                            <a href="{{ url_for('chisiamo_page') }}" class=" text-white hover:underline">Chi Siamo</a>
                         </li>
                         <li class="mb-4">
-                            <a href="#" class=" text-white hover:underline">Blog</a>
+                            <a href="{{ url_for('contatti_page') }}" class=" text-white hover:underline">Contatti</a>
                         </li>
                     </ul>
                 </div>

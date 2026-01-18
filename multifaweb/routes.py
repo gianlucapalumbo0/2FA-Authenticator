@@ -1,5 +1,18 @@
 from multifaweb import app
-from flask import render_template
+from flask import Flask, render_template
+from flask_sqlalchemy import SQLAlchemy
+
+app = Flask(__name__)
+app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///multifaweb.db'
+db = SQLAlchemy(app)
+
+
+class Item(db.Model):
+    id = db.Column(db.Integer, primary_key=True)
+    name = db.Column(db.String(100), nullable=False, unique=True)
+    image = db.Column(db.String(255), nullable=False)
+    price = db.Column(db.Float, nullable=False)
+    description = db.Column(db.String(500), nullable=False)    
 
 
 @app.route('/')
@@ -53,3 +66,12 @@ def prodotti_page():
 ]
 
     return render_template('prodotti.html', items=items)
+
+
+@app.route('/contatti')
+def contatti_page():
+    return render_template('contatti.html')
+
+@app.route('/chisiamo')
+def chisiamo_page():
+    return render_template('chisiamo.html')
