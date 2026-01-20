@@ -1,6 +1,8 @@
 from chiodofisso import app
-from flask import render_template
-from chiodofisso.models import Product
+from flask import render_template, redirect, url_for
+from chiodofisso.models import Product, User
+from chiodofisso.forms import RegisterForm
+from chiodofisso import db
 
 @app.route('/')
 @app.route('/home')
@@ -20,3 +22,26 @@ def contatti_page():
 @app.route('/chisiamo')
 def chisiamo_page():
     return render_template('chisiamo.html')
+
+
+@app.route('/register', methods = ['GET', 'POST'])
+def register_page():
+    form = RegisterForm()
+
+    if form.validate_on_submit():
+        user_to_create = User(username = form.username.data,
+                              email_address = form.email_address.data,
+                              password_hash = form.password1.data)
+        
+        db.session.add(user_to_create)
+        db.session.commit()
+        return redirect(url_for('home_page'))
+    
+    # Controlla se ci sono errori nel form
+    if form.errors != {}:  # se il dizionario degli errori NON è vuoto, significa che ci sono errori
+        for err_msg in form.errors.values():  # ciclo su ogni lista di messaggi di errore
+            print(f"C'è stato un errore durante la creazione dell'utente: {err_msg}")  # stampa l'errore in console
+
+
+
+    return render_template('register.html', form=form)
