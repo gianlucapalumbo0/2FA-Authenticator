@@ -1,7 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="f8242f8a-25c9-4d2d-b4eb-47c054fbd5f6" name="Changes" comment="" />
+    <list default="true" id="df88d5fb-008e-4c09-8a41-37f50cdd860c" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/2FA-Authenticator.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/routes.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/css/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/edilizia.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/falegnameria.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/ferramenta.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/giardinaggio.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/idraulica.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/logo.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/pittura.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_10.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_11.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_12.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_13.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_14.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_15.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_16.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_17.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_18.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_19.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_20.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_21.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_22.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_23.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_24.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_25.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_26.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_27.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_28.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_29.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_30.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_31.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_32.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_33.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_34.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_35.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_36.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_37.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_38.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_39.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_40.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_6.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_7.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_8.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/prodotto_9.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/img/utensili.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/static/src/input.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/templates/base.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/templates/chisiamo.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/templates/contatti.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/templates/home.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/multifaweb/templates/prodotti.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run.py" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -11,10 +77,9 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 7
+  "associatedIndex": 1
 }]]></component>
-  <component name="ProjectId" id="38Rd775jKJQHUQwnchDlLOK4jL6" />
+  <component name="ProjectId" id="38TwKaUd7JejIbOojyKLcZb0YBs" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -23,16 +88,16 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
     "nodejs_package_manager_path": "npm",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
   <component name="RunManager">
-    <configuration name="2FA-Authenticator" type="PythonConfigurationType" factoryName="Python">
-      <module name="2FA-Authenticator" />
+    <configuration name="ChiodoFisso" type="PythonConfigurationType" factoryName="Python">
+      <module name="ChiodoFisso" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
@@ -45,7 +110,7 @@
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/multifaweb/__init__.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/chiodofisso.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -65,12 +130,12 @@
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="f8242f8a-25c9-4d2d-b4eb-47c054fbd5f6" name="Changes" comment="" />
-      <created>1768766155801</created>
+      <changelist id="df88d5fb-008e-4c09-8a41-37f50cdd860c" name="Changes" comment="" />
+      <created>1768836808698</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1768766155801</updated>
-      <workItem from="1768766161178" duration="50000" />
+      <updated>1768836808698</updated>
+      <workItem from="1768836808700" duration="71000" />
     </task>
     <servers />
   </component>
