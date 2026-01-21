@@ -61,3 +61,8 @@ def login_page():
             flash('Username e password non corrispondono! Riprova.', category='danger')
 
     return render_template('login.html', form=form)
+
+
+@app.route('/profile')
+def profile_page():
+    return render_template('profile.html')

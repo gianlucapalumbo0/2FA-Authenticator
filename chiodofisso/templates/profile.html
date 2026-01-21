@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Profilo - {{ current_user.username }}{% endblock %}
+
+{% block content %}
+
+<div class="mt-10 flex justify-center items-start min-h-screen bg-gray-900 pt-20 px-4">
+
+    <!-- Card centrale -->
+    <div class="bg-gray-800 shadow-xl rounded-2xl w-full max-w-3xl p-8 space-y-8">
+
+        <h2 class="text-2xl font-bold text-white border-b border-gray-700 pb-4">Profilo Utente</h2>
+
+        <!-- Informazioni personali -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+            <!-- Username -->
+            <div>
+                <label class="block text-sm font-medium text-gray-300">Username</label>
+                <div class="mt-1 p-3 bg-gray-700 rounded-lg text-white">
+                    {{ current_user.username }}
+                </div>
+            </div>
+
+            <!-- Email -->
+            <div>
+                <label class="block text-sm font-medium text-gray-300">Email</label>
+                <div class="mt-1 p-3 bg-gray-700 rounded-lg text-white">
+                    {{ current_user.email_address }}
+                </div>
+            </div>
+
+            <!-- Budget -->
+            <div>
+                <label class="block text-sm font-medium text-gray-300">Saldo</label>
+                <div class="mt-1 p-3 bg-gray-700 rounded-lg text-white">
+                    {{ current_user.budget }} €
+                </div>
+            </div>
+
+        </div>
+
+        
+
+    </div>
+</div>
+
+{% endblock %}
