@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block title %}Login{% endblock %}
+
+{% block content %}
+
+
+<div
+    class="flex flex-col justify-center px-6 py-6 pb-10 bg-gray-900 mx-auto my-50 w-full max-w-md rounded-lg shadow-lg">
+
+    <div class="sm:mx-auto sm:w-full sm:max-w-sm">
+        <img src="../static/img/logo.png" alt="Your Company" class="mx-auto h-10 w-auto" />
+        <h2 class="mt-10 text-center text-2xl/9 font-bold tracking-tight text-white">Inserisci le tue credenziali</h2>
+    </div>
+
+    <div class="mt-10 sm:mx-auto sm:w-full sm:max-w-sm">
+        <form method="POST" class="space-y-6">
+            {{ form.hidden_tag() }} <!-- CSRF token attacchi Cross-Site Request Forgery.-->
+
+            <div>
+                {{ form.username.label(class="block text-sm/6 font-medium text-gray-100") }}
+                <div class="mt-2">
+                    {{ form.username(
+                    placeholder="Inserisci il tuo nome",
+                    autocomplete="given-name",
+                    class="block w-full rounded-md bg-white/5 px-3 py-1.5 text-white"
+                    ) }}
+                </div>
+            </div>
+
+            
+
+            <div>
+                {{ form.password.label(class="block text-sm/6 font-medium text-gray-100") }}
+                <div class="mt-2">
+                    {{ form.password(
+                    placeholder="Inserisci la tua password",
+                    autocomplete="new-password",
+                    class="block w-full rounded-md bg-white/5 px-3 py-1.5 text-white"
+                    ) }}
+                </div>
+            </div>
+
+           
+
+            <div>
+                {{ form.submit(
+                class="flex w-full justify-center rounded-md bg-indigo-500 px-3 py-1.5 text-white"
+                ) }}
+            </div>
+        </form>
+
+        <p class="mt-10 text-center text-sm/6 text-gray-400">
+            Non hai un account?
+            <a href="{{ url_for('register_page') }}" class="font-semibold text-indigo-400 hover:text-indigo-300">Registralo</a>
+        </p>
+    </div>
+</div>
+
+
+{% endblock %}

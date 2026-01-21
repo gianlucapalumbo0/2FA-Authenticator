@@ -34,8 +34,13 @@
                 <a href="{{ url_for('chisiamo_page') }}" class="text-sm/6 font-semibold text-white">Chi siamo</a>
                 <a href="{{ url_for('contatti_page') }}" class="text-sm/6 font-semibold text-white">Contatti</a>
             </div>
+            <!-- La navbar cambia a seconda se l'utente è loggato o meno -->
+            {% if current_user.is_authenticated %}
+            {% else %}
+
+            {% endif %}
             <div class="hidden lg:flex lg:flex-1 lg:justify-end">
-                <a href="#" class="text-sm/6 font-semibold text-white">Login</a>
+                <a href="{{ url_for('login_page') }}" class="text-sm/6 font-semibold text-white">Login</a>
                 <a href="{{ url_for('register_page') }}" class="mx-10 text-sm/6 font-semibold text-white">Register</a>
             </div>
 
@@ -93,7 +98,7 @@
               mb-4 flex items-start justify-between rounded-lg border px-4 py-3
               {% if category == 'success' %}
                 border-green-300 bg-green-100 text-green-800
-              {% elif category == 'error' %}
+              {% elif category == 'danger' %}
                 border-red-300 bg-red-100 text-red-800
               {% elif category == 'warning' %}
                 border-yellow-300 bg-yellow-100 text-yellow-800
