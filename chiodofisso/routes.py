@@ -3,7 +3,7 @@ from flask import render_template, redirect, url_for, flash
 from chiodofisso.models import Product, User
 from chiodofisso.forms import RegisterForm, LoginForm
 from chiodofisso import db
-from flask_login import login_user
+from flask_login import login_user, logout_user, login_required
 
 @app.route('/')
 @app.route('/home')
@@ -36,6 +36,7 @@ def register_page():
         
         db.session.add(user_to_create)
         db.session.commit()
+        flash(f'Registrazione avvenuta con successo! Provedi al login', category='success')
         return redirect(url_for('home_page'))
     
     # Controlla se ci sono errori nel form
@@ -66,3 +67,10 @@ def login_page():
 @app.route('/profile')
 def profile_page():
     return render_template('profile.html')
+
+
+@app.route('/logout')
+def logout_page():
+    logout_user()
+    flash('Hai effettuato il logout!', category='info')
+    return redirect(url_for('home_page'))
