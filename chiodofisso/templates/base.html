@@ -85,6 +85,32 @@
             </dialog>
         </el-dialog>
     </header>
+    {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+    <div class="fixed top-25 left-1/2 z-40 w-full max-w-xl -translate-x-1/2 px-4">
+        {% for category, message in messages %}
+        <div class="
+              mb-4 flex items-start justify-between rounded-lg border px-4 py-3
+              {% if category == 'success' %}
+                border-green-300 bg-green-100 text-green-800
+              {% elif category == 'error' %}
+                border-red-300 bg-red-100 text-red-800
+              {% elif category == 'warning' %}
+                border-yellow-300 bg-yellow-100 text-yellow-800
+              {% else %}
+                border-blue-300 bg-blue-100 text-blue-800
+              {% endif %}
+            ">
+            <span>{{ message }}</span>
+            <button onclick="this.parentElement.remove()" class="ml-4 font-bold hover:opacity-70">
+                &times;
+            </button>
+        </div>
+        {% endfor %}
+    </div>
+    {% endif %}
+    {% endwith %}
+
 
     {% block content %}
 

@@ -1,5 +1,5 @@
 from chiodofisso import app
-from flask import render_template, redirect, url_for
+from flask import render_template, redirect, url_for, flash
 from chiodofisso.models import Product, User
 from chiodofisso.forms import RegisterForm
 from chiodofisso import db
@@ -40,7 +40,7 @@ def register_page():
     # Controlla se ci sono errori nel form
     if form.errors != {}:  # se il dizionario degli errori NON è vuoto, significa che ci sono errori
         for err_msg in form.errors.values():  # ciclo su ogni lista di messaggi di errore
-            print(f"C'è stato un errore durante la creazione dell'utente: {err_msg}")  # stampa l'errore in console
+            flash(f"C'è stato un errore durante la creazione dell'utente: {err_msg}", category="danger")  # stampa l'errore in console
 
 
 
