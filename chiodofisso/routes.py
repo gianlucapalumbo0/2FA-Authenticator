@@ -1,7 +1,7 @@
 from chiodofisso import app
 from flask import render_template, redirect, url_for, flash
 from chiodofisso.models import Product, User
-from chiodofisso.forms import RegisterForm, LoginForm
+from chiodofisso.forms import RegisterForm, LoginForm, PurchaseProductForm
 from chiodofisso import db
 from flask_login import login_user, logout_user, login_required
 
@@ -74,3 +74,10 @@ def logout_page():
     logout_user()
     flash('Hai effettuato il logout!', category='info')
     return redirect(url_for('home_page'))
+
+
+@app.route('/order')
+def order_page():
+    purchase_form = PurchaseProductForm()
+    products =  Product.query.all()
+    return render_template('order.html', products=products, purchase_form=purchase_form)

@@ -35,4 +35,3 @@ class Product(db.Model):
     image = db.Column(db.String(1024), nullable=False)
     price = db.Column(db.Float, nullable=False)
     description = db.Column(db.String(1024), nullable=False)
-    owner = db.Column(db.Integer, db.ForeignKey('user.id'))
