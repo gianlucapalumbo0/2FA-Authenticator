@@ -3,50 +3,47 @@
 
 {% block content %}
 
+<div class="bg-white">
+    <div class="mx-auto max-w-2xl px-4 py-16 sm:px-6 sm:py-24 lg:max-w-7xl lg:px-8">
+        <h2 class="sr-only">Products</h2>
 
+        <div class="grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 xl:gap-x-8">
+            {% for product in products %}
+            <!-- Card del prodotto -->
+            <div class="group block p-4 border rounded-lg hover:shadow-lg transition-shadow">
+                <!-- Immagine -->
+                <img src="{{ url_for('static', filename='img/' ~ product.image) }}" alt="{{ product.name }}"
+                    class="aspect-square w-60 h-60 rounded-lg bg-gray-200 object-cover group-hover:opacity-75 xl:aspect-7/8" />
 
-    <!-- Prodotti -->
-    <!-- Product list -->
-    <div class="bg-white">
-        <div class="mx-auto max-w-2xl px-4 py-16 sm:px-6 sm:py-24 lg:max-w-7xl lg:px-8">
-            <h2 class="sr-only">Products</h2>
-    
-            <div class="grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 xl:gap-x-8">
-                {% for product in products %}
-                <a href="#" class="group block p-4 border rounded-lg hover:shadow-lg transition-shadow">
-                    <!-- Immagine -->
-                    <img src="{{ url_for('static', filename='img/' ~ product.image) }}" alt="{{ product.name }}"
-                        class="aspect-square w-60 h-60 rounded-lg bg-gray-200 object-cover group-hover:opacity-75 xl:aspect-7/8" />
-                
-                    <!-- Nome e prezzo -->
-                    <h3 class="mt-4 text-sm text-gray-700">{{ product.name }}</h3>
-                    <p class="mt-1 text-lg font-semibold text-gray-900">{{ product.price }}€</p>
-                
-                    <!-- Descrizione -->
-                    <p class="mt-2 text-sm text-gray-600 line-clamp-3">{{ product.description }}</p>
-                
-                    <!-- Bottoni -->
-                    {% if current_user.is_authenticated %}
-                    <div class="mt-4 flex space-x-2">
-                        <button type="button"
-                            class="flex-1 bg-green-500 text-white py-2 px-4 rounded-lg hover:bg-green-400 transition-colors">
-                            Aggiungi
-                        </button>
-                        <button type="button"
-                            class="flex-1 bg-red-500 text-white py-2 px-4 rounded-lg hover:bg-red-500 transition-colors">
-                            Rimuovi
-                        </button>
-                    </div>
-                    {% endif %}
-                </a>
+                <!-- Nome e prezzo -->
+                <h3 class="mt-4 text-sm text-gray-700">{{ product.name }}</h3>
+                <p class="mt-1 text-lg font-semibold text-gray-900">{{ product.price }}€</p>
 
-                {% endfor %}
+                <!-- Descrizione -->
+                <p class="mt-2 text-sm text-gray-600 line-clamp-3">{{ product.description }}</p>
+
+                <!-- Bottone acquista -->
+                {% if current_user.is_authenticated %}
+                <div class="mt-4 flex space-x-2">
+                    <button type="button" command="show-modal" commandfor="dialog-{{ product.id }}"
+                        class="flex-1 bg-green-500 text-white py-2 px-4 rounded-lg hover:bg-green-400 transition-colors">
+                        Acquista prodotto
+                    </button>
+                </div>
+                {% endif %}
             </div>
+            {% endfor %}
         </div>
     </div>
+</div>
+
+<!-- Modali prodotti -->
+{% for product in products %}
+{% include 'includes/products_modals.html' %}
+{% endfor %}
+
 {% endblock %}
 
-    
 
 
 

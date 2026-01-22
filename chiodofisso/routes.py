@@ -1,28 +1,38 @@
 from chiodofisso import app
-from flask import render_template, redirect, url_for, flash
+from flask import render_template, redirect, url_for, flash, request
 from chiodofisso.models import Product, User
 from chiodofisso.forms import RegisterForm, LoginForm, PurchaseProductForm
 from chiodofisso import db
-from flask_login import login_user, logout_user, login_required
+from flask_login import login_user, logout_user, login_required, current_user
 
 @app.route('/')
 @app.route('/home')
 def home_page():
     return render_template('home.html')
 
-@app.route('/prodotti')
+@app.route('/prodotti',  methods = ['GET', 'POST'])
 def prodotti_page():
+    purchase_form = PurchaseProductForm()
+    if request.method == 'POST':
+        purchase_product = request.form.get('purchase_product')
+        p_product_object = Product.query.filter_by(name=purchase_product).first()
+
+        if p_product_object:
+            if current_user.can_purchase(p_product_object):
+                p_product_object.owner = current_user.id
+                current_user.budget -= p_product_object.price
+                db.session.commit()
+                flash(f'Hai acquistato il prodotto: {p_product_object.name} al prezzo di {p_product_object.price}€', category='success')
+            else:
+                flash('Saldo insufficiente per completare l\'acquisto!', category='danger')
+        else:
+            flash('Errore, riprova più tardi!', category='danger')
+        
+        return redirect(url_for('prodotti_page'))
+
     products =  Product.query.all()
-    return render_template('prodotti.html', products=products)
 
-
-@app.route('/contatti')
-def contatti_page():
-    return render_template('contatti.html')
-
-@app.route('/chisiamo')
-def chisiamo_page():
-    return render_template('chisiamo.html')
+    return render_template('prodotti.html', products=products, purchase_form=purchase_form)
 
 
 @app.route('/register', methods = ['GET', 'POST'])
@@ -76,8 +86,3 @@ def logout_page():
     return redirect(url_for('home_page'))
 
 
-@app.route('/order')
-def order_page():
-    purchase_form = PurchaseProductForm()
-    products =  Product.query.all()
-    return render_template('order.html', products=products, purchase_form=purchase_form)

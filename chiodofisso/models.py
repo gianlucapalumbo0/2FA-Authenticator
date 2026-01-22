@@ -26,7 +26,9 @@ class User(db.Model, UserMixin):
     
     def check_password_correction(self, attempted_password):
         return bcrypt.check_password_hash(self.password_hash, attempted_password)
-
+    
+    def can_purchase(self, item_obj):
+        return self.budget >= item_obj.price
 
 
 class Product(db.Model):
@@ -35,3 +37,4 @@ class Product(db.Model):
     image = db.Column(db.String(1024), nullable=False)
     price = db.Column(db.Float, nullable=False)
     description = db.Column(db.String(1024), nullable=False)
+    owner = db.Column(db.Integer(), db.ForeignKey('user.id'))

@@ -30,6 +30,8 @@ class LoginForm(FlaskForm):
     submit = SubmitField('Sign In')
 
 
+class PurchaseProductForm(FlaskForm):
+    submit = SubmitField('Acquista!')
 
 
 
