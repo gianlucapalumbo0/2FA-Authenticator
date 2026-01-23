@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Registrazione 2FA{% endblock %}
+
+{% block content %}
+
+
+<div class="flex flex-col justify-center px-6 py-6 pb-10 bg-gray-900 mx-auto my-50 w-full max-w-md rounded-lg shadow-lg">
+
+    <!-- Logo e titolo -->
+    <div class="sm:mx-auto sm:w-full sm:max-w-sm text-center">
+        <img src="../static/img/logo.png" alt="Your Company" class="mx-auto h-12 w-auto" />
+        <h2 class="mt-8 text-3xl font-extrabold tracking-tight text-white">Configurazione 2FA</h2>
+    </div>
+
+    <!-- Istruzioni e QR Code -->
+    <div class="mt-8 sm:mx-auto sm:w-full sm:max-w-sm bg-gray-800 p-6 rounded-lg shadow-inner">
+        <div>
+            <label class="block text-sm font-medium text-gray-300 mb-2">Istruzioni</label>
+            <ul class="list-disc list-inside space-y-2 text-gray-200 text-sm">
+                <li>Scarica <span class="font-semibold">Google Authenticator</span> sul tuo smartphone</li>
+                <li>Configura un nuovo autenticatore</li>
+                <li>Dopo aver scannerizzato il QR code,
+                    <a href="{{ url_for('home_page') }}" class="font-semibold text-indigo-400 hover:text-indigo-300">clicca qui</a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="flex justify-center my-6">
+            <img id="qrcode" src="{{ url_for('qrcode') }}" class="border-4 border-gray-700 rounded-lg p-2 bg-white" alt="QR Code">
+        </div>
+
+        <p class="mt-6 text-center text-gray-400 text-sm">
+            Dopo aver scannerizzato il QR code,
+            <a href="{{ url_for('home_page') }}" class="font-semibold text-indigo-400 hover:text-indigo-300">clicca qui</a>
+        </p>
+    </div>
+</div>
+
+
+
+{% endblock %}
+
+
+
