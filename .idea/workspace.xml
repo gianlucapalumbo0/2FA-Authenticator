@@ -6,9 +6,9 @@
   <component name="ChangeListManager">
     <list default="true" id="df88d5fb-008e-4c09-8a41-37f50cdd860c" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/chiodofisso/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/chiodofisso/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/chiodofisso/forms.py" beforeDir="false" afterPath="$PROJECT_DIR$/chiodofisso/forms.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/chiodofisso/routes.py" beforeDir="false" afterPath="$PROJECT_DIR$/chiodofisso/routes.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/chiodofisso/static/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/chiodofisso/static/css/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/chiodofisso/templates/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/chiodofisso/templates/login.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -139,7 +139,7 @@
       <workItem from="1768836808700" duration="71000" />
       <workItem from="1769082179470" duration="4089000" />
       <workItem from="1769108621270" duration="359000" />
-      <workItem from="1769152347916" duration="3167000" />
+      <workItem from="1769152347916" duration="3836000" />
     </task>
     <servers />
   </component>

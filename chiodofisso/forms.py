@@ -27,6 +27,7 @@ class RegisterForm(FlaskForm):
 class LoginForm(FlaskForm):
     username = StringField('User Name:', validators=[DataRequired()])
     password = PasswordField('Password:', validators=[DataRequired()])
+    token = StringField('Token', validators=[DataRequired(), Length(6, 6)])
     submit = SubmitField('Sign In')
 
 

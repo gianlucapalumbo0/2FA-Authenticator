@@ -110,14 +110,23 @@ def login_page():
 
     if form.validate_on_submit():
         attempted_user = User.query.filter_by(username=form.username.data).first()
-        if attempted_user and attempted_user.check_password_correction(form.password.data):
-            login_user(attempted_user)
-            flash(f'Successo! Hai effettuato il login come: {attempted_user.username}', category='success')
-            return redirect(url_for('home_page'))
+
+        # Controllo username, password e token 2FA
+        if attempted_user:
+            password_correct = attempted_user.check_password_correction(form.password.data)
+            totp_correct = attempted_user.verify_totp(form.token.data)  # metodo per 2FA
+
+            if password_correct and totp_correct:
+                login_user(attempted_user)
+                flash(f'Successo! Hai effettuato il login come: {attempted_user.username}', category='success')
+                return redirect(url_for('home_page'))
+            else:
+                flash('Username, password o token 2FA non validi. Riprova.', category='danger')
         else:
-            flash('Username e password non corrispondono! Riprova.', category='danger')
+            flash('Utente non trovato. Riprova.', category='danger')
 
     return render_template('login.html', form=form)
+
 
 
 @app.route('/profile')
