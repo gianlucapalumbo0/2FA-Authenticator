@@ -83,9 +83,9 @@
                         <div class="mt-6 flow-root">
                             <div class="-my-6 divide-y divide-white/10">
                                 <div class="space-y-2 py-6">
-                                    <a href="#"
+                                    <a href="{{ url_for('home_page') }}"
                                         class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5">Home</a>
-                                    <a href="#"
+                                    <a href="{{ url_for('prodotti_page') }}"
                                         class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5">Prodotti</a>
                                     <a href="#"
                                         class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5">Chi
@@ -93,12 +93,22 @@
                                     <a href="#"
                                         class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5">Contatti</a>
                                 </div>
+
+                                {% if current_user.is_authenticated %}
+
+                                <div class="space-y-2 py-6">
+                                    <a href="{{ url_for('logout_page') }}" class=" text-base/7 font-semibold text-white">Logout</a>
+                                </div>
+
+                                {% else %}
                                 <div class="py-6">
-                                    <a href="#"
+                                    <a href="{{ url_for('login_page') }}"
                                         class="-mx-3 block rounded-lg px-3 py-2.5 text-base/7 font-semibold text-white hover:bg-white/5">Login</a>
-                                    <a href="#"
+                                    <a href="{{ url_for('register_page') }}"
                                         class="-mx-3 block rounded-lg px-3 py-2.5 text-base/7 font-semibold text-white hover:bg-white/5">Register</a>
                                 </div>
+                                {% endif %}
+
                             </div>
                         </div>
                     </el-dialog-panel>
